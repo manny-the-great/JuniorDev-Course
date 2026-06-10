@@ -1,21 +1,35 @@
-#first-paragraph {
+/* #first-paragraph {
   font-size: 20px;
   color: #48028a;
-}
+} */
 
-.paragraph-1 {
+/* .paragraph-1 {
   color: rgb(4, 54, 255);
-}
+} */
 
-.paragraph-2 {
-  color: rgb(105, 229, 11);
-}
-
-p {
+/* p {
   color: pink;
-}
+} */
 
 /* Level of Specificity/Priority */
 /* 
 ID > Class > Generics (Normal element names)
 */
+
+/* Box Model */
+/* 
+Content
+Padding
+Border
+Margin
+*/
+
+.box {
+  /* background-color: blueviolet; */
+  width: 100vw;
+  max-width: 200px;
+  border: 3px solid orangered;
+  padding: 20px 50px 20px 50px; /* T R B L */
+  margin: 20px 50px; /* T&B L&R */
+  box-sizing: border-box;
+}
