@@ -1,0 +1,44 @@
+/* Display and Position in CSS */
+
+/* Display = Block and Inline */
+
+body {
+  height: 150vh;
+}
+
+span {
+  display: inline;
+}
+
+/* Position =  Static, Relative, and Absolute */
+
+/* Static = The default position of all elements. Follows the normal flow of the page*/
+/* Realtive = follows the normal flow of the page, and can change its position by using top, right, bottom, left */
+/* Absolute = doesn't follow the normal flow of the page,can change position using TRBL, and the position of the elemet will be based on the nearest position of the relative parent element! */
+/* Fixed = doesn't follow the normal flow of the page, it uses TRBL, and the position is based on the position of the viewport (screen)*/
+/* Sticky = follows the normal flow of the page, until user scrolls past  certain point, and it will then become position: fixed */
+.title {
+  background-color: red;
+  position: absolute;
+  width: 100%;
+  bottom: 70px;
+  left: 0;
+  /* top: 40px;
+  left: 30px; */
+}
+
+.parent {
+  height: 200px;
+  background-color: red;
+  position: sticky;
+  top: 0;
+}
+
+.child {
+  width: 64px;
+  height: 64px;
+  background-color: green;
+  position: absolute;
+  top: 0;
+  right: 0;
+}

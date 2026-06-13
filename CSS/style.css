@@ -31,5 +31,5 @@ Margin
   border: 3px solid orangered;
   padding: 20px 50px 20px 50px; /* T R B L */
   margin: 20px 50px; /* T&B L&R */
-  box-sizing: border-box;
+  box-sizing: -box;
 }
