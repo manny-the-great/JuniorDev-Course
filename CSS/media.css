@@ -65,3 +65,11 @@ h1 {
     transform: translateY(16px);
   }
 }
+
+/* BEM in CSS 
+Naming Method: block__element--modifier
+
+B = Block
+E = Element
+M = Modifier
+*/
