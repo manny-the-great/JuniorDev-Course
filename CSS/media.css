@@ -1,0 +1,67 @@
+.title {
+  font-size: 52px;
+}
+
+.paragraph {
+  font-size: 32px;
+}
+/* Media Query */
+
+@media (max-width: 640px) {
+  .title {
+    font-size: 45px;
+  }
+
+  .paragraph {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 32px;
+  }
+
+  .paragraph {
+    font-size: 15px;
+  }
+}
+
+/* Pseudo Class Selectors */
+button {
+  transition: padding 300ms;
+  border-radius: 10px;
+}
+
+button:hover {
+  background-color: red;
+  opacity: 30%;
+  padding: 10px;
+  color: #000000;
+}
+
+/* Pseudo Elements */
+
+p::before {
+  content: "Hi, I am ";
+}
+
+p::after {
+  content: ", and I build amazing websites.";
+}
+
+/* CSS Animations */
+
+h1 {
+  animation: pointdown 1000ms infinite alternate-reverse;
+}
+
+@keyframes pointdown {
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(16px);
+  }
+}
