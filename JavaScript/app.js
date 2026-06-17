@@ -155,3 +155,6 @@ if (accessAge >= 18 && hasID === true) {
 if (accessAge >= 18 || hasID) {
   console.log("You may enter the club");
 }
+
+// Falsey Values = a value that returns false when converted to a boolean
+// undefined, null, NaN, 0, "empty string", false
