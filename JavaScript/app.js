@@ -158,3 +158,27 @@ if (accessAge >= 18 || hasID) {
 
 // Falsey Values = a value that returns false when converted to a boolean
 // undefined, null, NaN, 0, "empty string", false
+
+// Ternary Operators: A shortcut to write if else statement
+// (if) condition (is true) ? "Run this action" : (else) "Run this action"
+let isRaining = true;
+
+isRaining ? console.log("It is Raining.") : console.log("It is not raining.");
+
+// Storing Ternary into variable
+let entry =
+  accessAge >= 18 && hasID
+    ? "You have an access"
+    : "You do not have an access!";
+
+console.log(entry);
+
+// Challenge
+
+let loggedIn = true;
+let isA_Member = !true;
+
+let showVideo =
+  loggedIn && isA_Member ? "Show the video" : "Don't show the video";
+
+console.log(showVideo);
