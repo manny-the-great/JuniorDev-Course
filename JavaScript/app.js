@@ -79,3 +79,17 @@ console.log(fullName);
 const birthYear = 2002;
 // const cannot be re-assigned another value
 console.log(birthYear);
+
+let quiz = "Currency Converter ==>";
+console.log(quiz);
+
+// Currency Converter
+
+// $AUD to $USD Formula:
+
+// $AUD = $USD * 1.5
+
+let USD = 1200;
+let AUD = USD * 1.5;
+
+console.log(AUD);
