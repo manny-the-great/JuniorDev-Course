@@ -116,3 +116,27 @@ console.log(comparison);
 let compare = "5" === 5;
 
 console.log(compare);
+
+// Conditional Statements
+let hasAccess = !true;
+let signedIn = true;
+
+// if, else, and else-if statement
+if (hasAccess === true) {
+  console.log("Show user the video");
+} else if (signedIn === true) {
+  console.log("Tell user to upgrade their account");
+} else {
+  console.log("User should subscribe to have access");
+}
+
+let accessAge = 10;
+
+if (accessAge > 18) {
+  console.log(`You can enter the club. You are ${accessAge} years old`);
+} else if (accessAge === 18) {
+  console.log(`welcome to the club`);
+} else {
+  console.log(`You are ${accessAge} years old. Go back!`);
+}
+// ` ${I can take variable names and calculations} ` is known as template literals
