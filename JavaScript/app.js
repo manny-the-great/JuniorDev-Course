@@ -161,6 +161,7 @@ if (accessAge >= 18 || hasID) {
 
 // Ternary Operators: A shortcut to write if else statement
 // (if) condition (is true) ? "Run this action" : (else) "Run this action"
+
 let isRaining = true;
 
 isRaining ? console.log("It is Raining.") : console.log("It is not raining.");
@@ -182,3 +183,5 @@ let showVideo =
   loggedIn && isA_Member ? "Show the video" : "Don't show the video";
 
 console.log(showVideo);
+
+// Loops: used to repeat a code until a certain conditon is met.
