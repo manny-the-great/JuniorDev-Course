@@ -41,3 +41,13 @@ console.log(string[string.length - 1]);
 
 // BOOLEANS - true or false values
 // Can be used for conditional statements and comparison
+
+// NULL & UNDEFINED
+// Null = intentionally stating that the value should be nothing.
+
+let code = null;
+
+// Undefined is when the value is not specified or not set.
+
+// NaN = not a number
+// Doing operations that aren't a number
