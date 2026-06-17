@@ -34,3 +34,9 @@ console.log(string.length);
 // Length - 1 = 9 characters
 // The letter in index "9" is "t", so the result is "t"
 console.log(string[string.length - 1]);
+
+// NUMBERS
+// Arithmetic operations like +, -, /, % (remainder) can be performed in numbers
+// It uses the BODMAS / PEDMAS structure
+
+//
