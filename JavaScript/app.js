@@ -130,13 +130,28 @@ if (hasAccess === true) {
   console.log("User should subscribe to have access");
 }
 
-let accessAge = 10;
+let clubAge = 10;
 
-if (accessAge > 18) {
-  console.log(`You can enter the club. You are ${accessAge} years old`);
-} else if (accessAge === 18) {
+if (clubAge > 18) {
+  console.log(`You can enter the club. You are ${clubAge} years old`);
+} else if (clubAge === 18) {
   console.log(`welcome to the club`);
 } else {
-  console.log(`You are ${accessAge} years old. Go back!`);
+  console.log(`You are ${clubAge} years old. Go back!`);
 }
 // ` ${I can take variable names and calculations} ` is known as template literals
+
+// Logical Operators
+// && -> AND : will be true if both conditions are true
+// || -> OR : will be true if at least one condition is true
+
+let accessAge = 19;
+let hasID = true;
+
+if (accessAge >= 18 && hasID === true) {
+  console.log("You may enter the club");
+}
+
+if (accessAge >= 18 || hasID) {
+  console.log("You may enter the club");
+}
