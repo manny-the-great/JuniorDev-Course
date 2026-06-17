@@ -1,0 +1,36 @@
+// Variable and Data Type
+
+// Data Types allows us to organize our data into different types
+// String
+// Number
+// Boolean
+// Undefined
+// Null
+
+// STRINGS
+// Can be used in form of "", '', or ``
+console.log("Hello World, I am learning  JavaScript!");
+console.log("Even if I write 1 2 3 @ % &, they are all strings");
+
+// Concatenation of strings
+console.log("Manny " + "Johnson");
+
+// How to get the first character of a string
+
+// In programming,indexing starts from "0"
+console.log("GOOGLE"[5]); // This logs "E" to the console
+
+// Another method of indexing
+
+// Returning the length of a string
+console.log("Manny".length); // logs 5 to the console
+
+let string = "JavaScript";
+
+console.log(string);
+console.log(string.length);
+// String length - 1 = length of string minus 1, and return the character in indexing form
+// String length = 10 characters
+// Length - 1 = 9 characters
+// The letter in index "9" is "t", so the result is "t"
+console.log(string[string.length - 1]);
