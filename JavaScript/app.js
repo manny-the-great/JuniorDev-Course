@@ -39,4 +39,5 @@ console.log(string[string.length - 1]);
 // Arithmetic operations like +, -, /, % (remainder) can be performed in numbers
 // It uses the BODMAS / PEDMAS structure
 
-//
+// BOOLEANS - true or false values
+// Can be used for conditional statements and comparison
