@@ -93,3 +93,26 @@ let USD = 1200;
 let AUD = USD * 1.5;
 
 console.log(AUD);
+
+// Comparison Operators
+// They return true or false values too
+// >, <, >=, <=
+
+// EQUALITY OPERATORS
+// This is an assignment operator
+
+// == means equal to (loose equality operator)
+
+// === is a sttict equality operator that can only be equal, if the data type is also equal
+
+// != this mean not qeual to
+
+// !== strict not equal
+
+let comparison = "4" == 4;
+
+console.log(comparison);
+
+let compare = "5" === 5;
+
+console.log(compare);
