@@ -51,3 +51,31 @@ let code = null;
 
 // NaN = not a number
 // Doing operations that aren't a number
+
+// VARIABLES = used to store a piece of data that can be accessed and used multiple times
+let intro = "I am a Dev.";
+
+console.log(intro);
+console.log(intro);
+console.log(intro);
+
+// Variable Declaration Method = let, const and var
+// let and const are the best ways to declare variables
+
+// Naming Variables
+
+let userEmail = "manny@gmail.com";
+console.log(userEmail);
+
+let age = 23;
+age = 24;
+age = age + 1;
+
+console.log(age);
+
+let fullName = "Manny Johnson";
+console.log(fullName);
+
+const birthYear = 2002;
+// const cannot be re-assigned another value
+console.log(birthYear);
